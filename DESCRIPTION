@@ -29,9 +29,10 @@ Suggests:
     spelling,
     testthat
 Remotes: 
-    jefferis/nat,
-    jefferislab/nat.templatebrains
+    natverse/nat,
+    natverse/nat.templatebrains
 Encoding: UTF-8
 Language: en-GB
 LazyData: true
+LazyDataCompression: xz
 RoxygenNote: 7.1.2
